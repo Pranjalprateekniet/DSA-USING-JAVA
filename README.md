@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3731-find-missing-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/4038-count-integers-appearing-in-a-single-block/) | Easy |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/4067-longest-subarray-with-restricted-pair-sums/) | Medium |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
