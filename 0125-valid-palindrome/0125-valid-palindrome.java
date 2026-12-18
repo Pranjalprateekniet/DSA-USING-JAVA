@@ -1,17 +1,26 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        
-        String st=s.replaceAll("[^a-zA-Z0-9]","").toLowerCase();
-        if(st.length()==1 || st.length()==0)
+        if(s.isEmpty())
             return true;
-            int n=st.length();
-        return reverse(st,0,n-1);
-    }
-    private boolean reverse(String s,int left,int right){
-        if(s.charAt(left)!=s.charAt(right))
-            return false;
-        if(left>=right)
-            return true;
-        return reverse(s,left+1,right-1);
+        s=s.toLowerCase();
+        int start=0;
+        int end=s.length()-1;
+        while(start<=end){
+            char currfirst=s.charAt(start);
+            char currlast=s.charAt(end);
+            if(!Character.isLetterOrDigit(currfirst))
+                start++;
+            else if(!Character.isLetterOrDigit(currlast))
+                end--;
+            else
+                {
+                    if(currfirst!=currlast)
+                        return false;
+                    start++;
+                    end--;
+                }
+            
+        }
+        return true;
     }
 }
