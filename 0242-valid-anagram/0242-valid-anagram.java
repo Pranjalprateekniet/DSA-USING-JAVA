@@ -2,9 +2,9 @@ class Solution {
     public boolean isAnagram(String s, String t) {
         if(s.length()!=t.length())
             return false;
+        int n=s.length();
         HashMap<Character,Integer>map1=new HashMap<>();
         HashMap<Character,Integer>map2=new HashMap<>();
-        int n=s.length();
         for(int i=0;i<n;i++){
             char ch1=s.charAt(i);
             char ch2=t.charAt(i);
