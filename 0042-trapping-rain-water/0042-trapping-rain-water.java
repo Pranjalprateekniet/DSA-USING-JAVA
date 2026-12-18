@@ -1,7 +1,6 @@
 class Solution {
-    
     public int trap(int[] arr) {
-        int n = arr.length;
+        int n=arr.length;
         int totalwater=0;
         int leftmax=0;
         int rightmax=0;
