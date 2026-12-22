@@ -1,6 +1,6 @@
 import java.util.*;
 public class vms {
-    static Scanner sc = new Scanner(System.in);
+    static Scanner sc= new Scanner(System.in);
     static HashSet<Integer> voterIds = new HashSet<>();
     static ArrayList<String> voterList = new ArrayList<>();
     static int nextId=0;
