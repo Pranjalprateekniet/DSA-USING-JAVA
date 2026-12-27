@@ -1,29 +1,31 @@
 class Solution {
+    public int[][] floodFill(int[][] grid, int sr, int sc, int nc) {
+        int n=grid.length;
+        int m=grid[0].length;
+        boolean[][] vis=new boolean[n][m];
+        int ans[][]=grid;
+        int ini=grid[sr][sc];
+        dfs(grid,sr,sc,nc,ini,ans);
+        return ans;
+    }
     private static boolean isvalid(int i,int j,int n,int m){
-        if(i<0 || j<0 ||i>=n || j>=m)
+        if(i<0 || i>=n || j<0 || j>=m)
             return false;
         return true;
     }
-    public int[][] floodFill(int[][] grid, int sr, int sc, int newColor) {
+    private static void dfs(int grid[][],int sr,int sc,int nc,int ini,int[][] ans){
         int n=grid.length;
         int m=grid[0].length;
-        int ini=grid[sr][sc];
-        int ans[][]=grid;
-        dfs(sr,sc,grid,ans,newColor,ini);
-        return ans;
-    }
-    private static void dfs(int row,int col,int grid[][],int[][] ans,int nc,int ini){
-        ans[row][col]=nc;
-        int n=grid.length;
-        int m=grid[0].length;
-        ans[row][col]=nc;
+        ans[sr][sc]=nc;
         int delrow[]={-1,0,1,0};
         int delcol[]={0,1,0,-1};
         for(int i=0;i<4;i++){
-            int newrow=row+delrow[i];
-            int newcol=col+delcol[i];
-            if(isvalid(newrow,newcol,n,m) && grid[newrow][newcol]==ini && ans[newrow][newcol]!=nc)
-                dfs(newrow,newcol,grid,ans,nc,ini);
+            int newrow=delrow[i]+sr;
+            int newcol=delcol[i]+sc;
+            if(isvalid(newrow,newcol,n,m) && grid[newrow][newcol]==ini && ans[newrow][newcol]!=nc ){
+                dfs(grid,newrow,newcol,nc,ini,ans);
+            }
         }
+
     }
 }
