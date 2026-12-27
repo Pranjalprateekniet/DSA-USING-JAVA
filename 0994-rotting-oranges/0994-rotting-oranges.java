@@ -1,5 +1,5 @@
 class Solution {
-    private boolean isvalid(int i,int j,int n,int m){
+    private static boolean isvalid(int i,int j,int n,int m){
         if(i<0 || i>=n || j<0 || j>=m)
             return false;
         return true;
@@ -7,7 +7,7 @@ class Solution {
     public int orangesRotting(int[][] grid) {
         int n=grid.length;
         int m=grid[0].length;
-        int vis[][]=new int[n][m];
+        boolean vis[][]=new boolean[n][m];
         int total=0;
         int time=0;
         int c=0;
@@ -16,8 +16,9 @@ class Solution {
             for(int j=0;j<m;j++){
                 if(grid[i][j]!=0)
                     total++;
-                if(grid[i][j]==2){
-                    vis[i][j]=2;
+                if(grid[i][j]==2)
+                {
+                    vis[i][j]=true;
                     q.add(new int[]{i,j});
                 }
             }
@@ -32,10 +33,11 @@ class Solution {
                 int delrow[]={-1,0,1,0};
                 int delcol[]={0,1,0,-1};
                 for(int i=0;i<4;i++){
-                    int newrow=row+delrow[i];
-                    int newcol=col+delcol[i];
-                    if(isvalid(newrow,newcol,n,m) && (grid[newrow][newcol]==1) && vis[newrow][newcol]==0){
-                        vis[newrow][newcol]=2;
+                    int newrow=delrow[i]+row;
+                    int newcol=delcol[i]+col;
+                    if(isvalid(newrow,newcol,n,m) && grid[newrow][newcol]==1 && !vis[newrow][newcol])
+                    {
+                        vis[newrow][newcol]=true;
                         q.add(new int[]{newrow,newcol});
                     }
                 }
@@ -46,6 +48,5 @@ class Solution {
         if(total==c)
             return time;
         return -1;
-
     }
 }
