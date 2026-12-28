@@ -286,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3904-smallest-stable-index-ii](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/4038-count-integers-appearing-in-a-single-block/) | Easy |
 | [4044-count-good-cyclic-rotations](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/4044-count-good-cyclic-rotations/) | Medium |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/4061-minimum-queen-moves-to-reach-target/) | Easy |
@@ -471,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4044-count-good-cyclic-rotations](https://github.com/Pranjalprateekniet/DSA-USING-JAVA/tree/main/4044-count-good-cyclic-rotations/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
