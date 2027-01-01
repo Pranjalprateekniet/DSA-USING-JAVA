@@ -10,7 +10,8 @@ public class Solution extends VersionControl {
             if(isBadVersion(mid))
                 high=mid-1;
             else
-                low=mid+1;     
+                low=mid+1;
+            
         }
         return low;
     }
